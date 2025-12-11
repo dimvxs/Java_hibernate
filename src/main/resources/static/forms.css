@@ -1,0 +1,72 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #0B0C10;
+    color: #C5C6C7;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #66FCF1;
+}
+
+form {
+    width: 400px;
+    margin: 40px auto;
+    background-color: #1F2833;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #66FCF1;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: calc(100% - 20px);
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #45A29E;
+    border-radius: 6px;
+    background-color: #1F2833;
+    color: #C5C6C7;
+    transition: border 0.3s;
+}
+
+input:focus {
+    border-color: #66FCF1;
+}
+
+button {
+    width: 100%;
+    background-color: #45A29E;
+    color: #C5C6C7;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+    background-color: #66FCF1;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.link {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.link a {
+    color: #66FCF1;
+    text-decoration: none;
+}

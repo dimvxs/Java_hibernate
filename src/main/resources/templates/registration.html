@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Регистрация</title>
+<link rel="stylesheet" href="forms.css">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<h1>Регистрация</h1>
+<form method="post" action="/register">
+  <label>Имя пользователя</label>
+  <input type="text" name="username" required />
+
+  <label>Email</label>
+  <input type="email" name="email" required />
+
+  <label>Пароль</label>
+  <input type="password" name="password" required />
+
+  <button type="submit">Зарегистрироваться</button>
+
+  <div class="link">Уже есть аккаунт? <a href="login.html">Войти</a></div>
+</form>
+</body>
+</html>
